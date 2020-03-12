@@ -1,4 +1,3 @@
-Welcome to the NukeCaravan wiki!
 Планы развития:
 1. Случайно появляющиеся города
 
